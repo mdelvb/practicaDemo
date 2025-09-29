@@ -1,0 +1,121 @@
+<!-- Header con logo
+Barra de navegación (<nav>)
+Imagen de producto
+Video o iframe
+Formulario de contacto
+Tabla de datos -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Proyecto Web</title>
+  <!-- <link rel="stylesheet" href="./css/styles.css">
+</head> -->
+<body>
+
+  <!-- Header con logo -->
+  <header>
+    <img src="./img/logo.webp" alt="Logo del proyecto" width="150">
+    <h1>Mi Tienda Online</h1>
+  </header>
+
+  <!-- Barra de navegación -->
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Sección de inicio / producto -->
+    <section id="inicio">
+      <h2>Producto destacado</h2>
+      <img src="./img/black.jpg" alt="Producto destacado" width="400">
+    </section>
+
+    <!-- Sección de video -->
+    <section id="servicios">
+      <h2>Video promocional</h2>
+      <video controls width="400">
+        <source src="./video/video.mp4" type="video/mp4">
+        <track src="./video/subtitulos.vtt" kind="subtitles" srclang="es" label="Español">
+        Tu navegador no soporta video.
+      </video>
+    </section>
+
+    <!-- Sección de contacto -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form action="https://formspree.io/f/tu-codigo-aqui" method="POST">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <br><br>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" cols="50" required></textarea>
+        <br><br>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- Sección de tabla de datos -->
+    <section>
+      <h2>Tabla de Contactos</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Correo</th>
+            <th>Mensaje</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>María Pérez</td>
+            <td>maria@email.com</td>
+            <td>Consulta sobre productos</td>
+            <td>Respondido</td>
+          </tr>
+          <tr>
+            <td>Juan Gómez</td>
+            <td>juan@email.com</td>
+            <td>Pedido de información</td>
+            <td>Pendiente</td>
+          </tr>
+          <tr>
+            <td colspan="4">
+              Mensajes pendientes de respuesta
+            </td>
+          </tr>
+          <tr>
+            <td>Ana López</td>
+            <td>ana@email.com</td>
+            <td>Consulta sobre envíos</td>
+            <td>Pendiente</td>
+          </tr>
+          <tr>
+            <td>Pedro Fernández</td>
+            <td>pedro@email.com</td>
+            <td>Solicitud de devolución</td>
+            <td>Pendiente</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+</body>
+</html>
